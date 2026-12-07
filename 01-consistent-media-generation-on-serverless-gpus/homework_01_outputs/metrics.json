@@ -1,0 +1,76 @@
+{
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "modality": "Image",
+  "deployment": "Endpoint",
+  "gpu": "NVIDIA L40S",
+  "region": "eu-north1",
+  "assets_generated": 10,
+  "hourly_price_usd": 0.81,
+  "readiness_s": 0.18576175000634976,
+  "median_generation_s": 1.6650086459994782,
+  "fixed_cost_usd": 4.17963937514287e-05,
+  "marginal_cost_usd": 0.0003746269453498826,
+  "projected_cost_per_asset_1000": 0.00037466874174363405,
+  "results": [
+    {
+      "asset": 1,
+      "prompt": "Premium coffee product photography,\n    matte forest green coffee packaging,\n    placed in a snowy Finnish forest,\n    Scandinavian minimalism,\n    cinematic natural lighting,\n    professional commercial advertising,\n    realistic details, no text, no watermark",
+      "generation_time_s": 1.6901032089954242,
+      "file": "homework_01_outputs/image_01.png"
+    },
+    {
+      "asset": 2,
+      "prompt": "Premium coffee product photography,\n    matte forest green coffee packaging,\n    placed in a peaceful lakeside cabin,\n    Scandinavian minimalism,\n    cinematic natural lighting,\n    professional commercial advertising,\n    realistic details, no text, no watermark",
+      "generation_time_s": 1.6820752089988673,
+      "file": "homework_01_outputs/image_02.png"
+    },
+    {
+      "asset": 3,
+      "prompt": "Premium coffee product photography,\n    matte forest green coffee packaging,\n    placed in a Scandinavian minimalist kitchen,\n    Scandinavian minimalism,\n    cinematic natural lighting,\n    professional commercial advertising,\n    realistic details, no text, no watermark",
+      "generation_time_s": 1.6448292910063174,
+      "file": "homework_01_outputs/image_03.png"
+    },
+    {
+      "asset": 4,
+      "prompt": "Premium coffee product photography,\n    matte forest green coffee packaging,\n    placed in a wooden table overlooking a frozen lake,\n    Scandinavian minimalism,\n    cinematic natural lighting,\n    professional commercial advertising,\n    realistic details, no text, no watermark",
+      "generation_time_s": 1.814119832997676,
+      "file": "homework_01_outputs/image_04.png"
+    },
+    {
+      "asset": 5,
+      "prompt": "Premium coffee product photography,\n    matte forest green coffee packaging,\n    placed in a cozy Nordic fireplace,\n    Scandinavian minimalism,\n    cinematic natural lighting,\n    professional commercial advertising,\n    realistic details, no text, no watermark",
+      "generation_time_s": 2.213365542003885,
+      "file": "homework_01_outputs/image_05.png"
+    },
+    {
+      "asset": 6,
+      "prompt": "Premium coffee product photography,\n    matte forest green coffee packaging,\n    placed in a mountain landscape at sunrise,\n    Scandinavian minimalism,\n    cinematic natural lighting,\n    professional commercial advertising,\n    realistic details, no text, no watermark",
+      "generation_time_s": 2.6016989999916404,
+      "file": "homework_01_outputs/image_06.png"
+    },
+    {
+      "asset": 7,
+      "prompt": "Premium coffee product photography,\n    matte forest green coffee packaging,\n    placed in a modern Scandinavian cafe,\n    Scandinavian minimalism,\n    cinematic natural lighting,\n    professional commercial advertising,\n    realistic details, no text, no watermark",
+      "generation_time_s": 1.647942083000089,
+      "file": "homework_01_outputs/image_07.png"
+    },
+    {
+      "asset": 8,
+      "prompt": "Premium coffee product photography,\n    matte forest green coffee packaging,\n    placed in a Finnish summer cottage,\n    Scandinavian minimalism,\n    cinematic natural lighting,\n    professional commercial advertising,\n    realistic details, no text, no watermark",
+      "generation_time_s": 1.6365610000066226,
+      "file": "homework_01_outputs/image_08.png"
+    },
+    {
+      "asset": 9,
+      "prompt": "Premium coffee product photography,\n    matte forest green coffee packaging,\n    placed in a snowy forest under the northern lights,\n    Scandinavian minimalism,\n    cinematic natural lighting,\n    professional commercial advertising,\n    realistic details, no text, no watermark",
+      "generation_time_s": 1.6357549160020426,
+      "file": "homework_01_outputs/image_09.png"
+    },
+    {
+      "asset": 10,
+      "prompt": "Premium coffee product photography,\n    matte forest green coffee packaging,\n    placed in a misty Nordic countryside,\n    Scandinavian minimalism,\n    cinematic natural lighting,\n    professional commercial advertising,\n    realistic details, no text, no watermark",
+      "generation_time_s": 1.6004722920042695,
+      "file": "homework_01_outputs/image_10.png"
+    }
+  ]
+}
