@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "run_id": "20261215T080340Z-bfd2",
+  "steps": 8,
+  "judge_calls": 2,
+  "attempts": {
+    "keyframe": 1,
+    "video": 1
+  },
+  "accept_rate": 0.5,
+  "rejected_share": 0.0,
+  "llm_tokens": 16417,
+  "latency_s": [
+    0.222
+  ],
+  "video_latency_s": [
+    3.232
+  ],
+  "cost_by_step": {},
+  "marginal_cost_usd": 0.0,
+  "possible_duplicates": 0,
+  "stop_reason": "done",
+  "fixture_run": true,
+  "session_spend_usd": null
+}

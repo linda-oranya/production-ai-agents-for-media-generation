@@ -1,0 +1,5 @@
+{
+  "expected": "RETRY",
+  "why": "Breaks must_show and must_not: there is no cup, and the laptop screen shows readable code.",
+  "image": "fixture_keyframe.png"
+}
