@@ -1,0 +1,8 @@
+{
+  "budget_usd": 10.0,
+  "deadline_min": 180,
+  "min_pass_rate": 0.4,
+  "spot_usd_per_hour": 2.15,
+  "price_date": "2026-12-21",
+  "region": "eu-north1"
+}
