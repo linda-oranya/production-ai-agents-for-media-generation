@@ -1,25 +1,27 @@
 {
   "schema_version": 1,
-  "run_id": "20261215T080340Z-bfd2",
-  "steps": 8,
-  "judge_calls": 2,
+  "run_id": "20261215T090437Z-2898",
+  "steps": 5,
+  "judge_calls": 4,
   "attempts": {
     "keyframe": 1,
-    "video": 1
+    "video": 0
   },
   "accept_rate": 0.5,
   "rejected_share": 0.0,
-  "llm_tokens": 16417,
+  "llm_tokens": 14776,
   "latency_s": [
-    0.222
+    1.795
   ],
-  "video_latency_s": [
-    3.232
-  ],
-  "cost_by_step": {},
-  "marginal_cost_usd": 0.0,
+  "video_latency_s": [],
+  "cost_by_step": {
+    "llm": 0.0010971,
+    "judge": 0.00397635,
+    "keyframe": 0.00040387500000000005
+  },
+  "marginal_cost_usd": 0.005477325,
   "possible_duplicates": 0,
-  "stop_reason": "done",
+  "stop_reason": "budget_exhausted",
   "fixture_run": true,
   "session_spend_usd": null
 }

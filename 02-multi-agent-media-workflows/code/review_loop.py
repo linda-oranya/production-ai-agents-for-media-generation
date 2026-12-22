@@ -321,7 +321,10 @@ def make_agents(model, judge_model) -> tuple[Agent, Agent, Agent]:
         output_type=Plan,
         instructions=(
             "Turn the ad brief into one keyframe prompt and one motion prompt for a 5-second clip. "
-            "Show everything in must_show; nothing in must_not."
+            "Show everything in must_show; nothing in must_not. "
+            "The cup is plain: no logo, no brand name, no lettering. "
+            "The laptop screen is dark or blurred, with no readable characters and no code. "
+            "The keyframe freezes the sip, with the cup at the person's lips and their shoulders relaxed."
         ),
     )
     generator = Agent(
