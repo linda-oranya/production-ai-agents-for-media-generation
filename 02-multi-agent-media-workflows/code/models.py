@@ -85,10 +85,10 @@ class VideoSpec(BaseModel):
         }
 
 
-# Candidate IDs from the Token Factory docs examples. [verify: T3 bench pins the LLM,
-# T9 pins the judge]. Model IDs on Token Factory change; change them here only.
-LLM = LLMSpec(model="meta-llama/Meta-Llama-3.1-70B-Instruct")
-JUDGE = LLMSpec(model="Qwen/Qwen2-VL-72B-Instruct")
+# Token Factory model IDs change. These two were on the model list on 2026-12-15.
+# The planner and generator need tool calling. The judge needs a vision model.
+LLM = LLMSpec(model="openai/gpt-oss-120b")
+JUDGE = LLMSpec(model="nvidia/Nemotron-3.5-Super-VL")
 
 # Same Sana revision as Module 1. 832x480 so the keyframe matches the video frame.
 SANA = ImageSpec(
